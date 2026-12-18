@@ -1,0 +1,463 @@
+[
+  {
+    "id": "m01",
+    "received": "2026-12-11T08:02:00+05:30",
+    "subject": "Where is my technician?",
+    "body_redacted": "My AC service was booked for today between 10 and 1. Nobody has called. Ticket SR-40112. Please tell me when he will come.",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40112",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 0,
+    "decision": "REVIEW",
+    "route_to": "dispatch",
+    "reasons": [
+      "visit is today: the 07:00 export may be out of date; dispatch must confirm"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. The technician visit for your Split AC (SR-40112) is scheduled for Friday 11 December, between 10 am and 1 pm.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m02",
+    "received": "2026-12-11T08:15:00+05:30",
+    "subject": "Refund",
+    "body_redacted": "I returned the mixer grinder on 2 December, courier picked it up. Still no refund. Order KH-77821.",
+    "category": "refund",
+    "language": "english",
+    "ticket_ref": null,
+    "order_ref": "KH-77821",
+    "ticket_found": false,
+    "ticket_status": null,
+    "prior_contacts_same_ticket": 0,
+    "decision": "REVIEW",
+    "route_to": "returns_team",
+    "reasons": [
+      "refund status is not in the ticket export; returns team must look it up"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in about order KH-77821. We have passed your refund query to our returns team, who will reply with the status.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m03",
+    "received": "2026-12-11T08:31:00+05:30",
+    "subject": "washing machine leaking AGAIN",
+    "body_redacted": "This is the third visit. Third. The technician replaced the same pipe twice and it is leaking again. If this is not fixed this week I am going to the consumer forum. SR-39877. Call me on [PHONE REDACTED].",
+    "category": "legal_threat",
+    "language": "english",
+    "ticket_ref": "SR-39877",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "closed",
+    "prior_contacts_same_ticket": 0,
+    "decision": "ESCALATE",
+    "route_to": "service_manager",
+    "reasons": [
+      "repeat failure and/or legal threat (consumer forum)",
+      "SR-39877 is CLOSED in the export but the customer says it is not fixed",
+      "personal data redacted from the output: phone_number"
+    ],
+    "draft_reply": "Hello,\n\nWe are sorry the repair has not solved the problem. A senior member of our service team will call you today about SR-39877.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m04",
+    "received": "2026-12-11T08:47:00+05:30",
+    "subject": "technician kab aayega",
+    "body_redacted": "Bhaiya mera fridge repair ka ticket SR-40130 hai, technician kab aayega? Kal se wait kar rahe hain.",
+    "category": "status",
+    "language": "hinglish",
+    "ticket_ref": "SR-40130",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "unassigned",
+    "prior_contacts_same_ticket": 0,
+    "decision": "REVIEW",
+    "route_to": "dispatch",
+    "reasons": [
+      "ticket is unassigned: needs someone to act, not just a reply"
+    ],
+    "draft_reply": "Namaste,\n\nAapka Refrigerator ticket (SR-40130) humein mil gaya hai. Hum technician assign kar rahe hain aur visit ka time jald confirm karenge.\n\nDhanyavaad,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m05",
+    "received": "2026-12-11T09:05:00+05:30",
+    "subject": "Status of my service request",
+    "body_redacted": "Hi, could you share the status of SR-40087? Thanks.",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40087",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 0,
+    "decision": "READY",
+    "route_to": "support_team",
+    "reasons": [
+      "reply uses only export fields for SR-40087 (scheduled)"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. The technician visit for your Split AC (SR-40087) is scheduled for Saturday 12 December, between 2 pm and 5 pm.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m06",
+    "received": "2026-12-11T09:20:00+05:30",
+    "subject": "Invoice 2291 – payment reminder",
+    "body_redacted": "Dear team, this is a reminder that invoice 2291 for compressor spares (Lot 14) is overdue by 21 days. Kindly arrange payment. Regards, Accounts, Sharma Cooling Components Pvt Ltd.",
+    "category": "vendor",
+    "language": "english",
+    "ticket_ref": null,
+    "order_ref": null,
+    "ticket_found": false,
+    "ticket_status": null,
+    "prior_contacts_same_ticket": 0,
+    "decision": "NO_REPLY",
+    "route_to": "accounts_payable",
+    "reasons": [
+      "supplier invoice, not a customer: forward to accounts"
+    ],
+    "draft_reply": ""
+  },
+  {
+    "id": "m07",
+    "received": "2026-12-11T09:41:00+05:30",
+    "subject": "Re: Where is my technician?",
+    "body_redacted": "Following up on my earlier mail. Still nobody. SR-40112. It is 9:40 now.",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40112",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 1,
+    "decision": "REVIEW",
+    "route_to": "dispatch",
+    "reasons": [
+      "visit is today: the 07:00 export may be out of date; dispatch must confirm"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. The technician visit for your Split AC (SR-40112) is scheduled for Friday 11 December, between 10 am and 1 pm.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m08",
+    "received": "2026-12-11T10:02:00+05:30",
+    "subject": "Warranty claim documents",
+    "body_redacted": "Attaching my Aadhaar for the warranty claim as your technician asked. Aadhaar no [AADHAAR REDACTED]. Ticket SR-40141. Invoice also attached.",
+    "category": "documents",
+    "language": "english",
+    "ticket_ref": "SR-40141",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "awaiting_documents",
+    "prior_contacts_same_ticket": 0,
+    "decision": "REVIEW",
+    "route_to": "dispatch",
+    "reasons": [
+      "ticket is awaiting_documents: needs someone to act, not just a reply",
+      "documents attached: an agent must check them",
+      "personal data redacted from the output: aadhaar_number",
+      "Aadhaar sent by email: delete from mailbox; check why a technician asked for it"
+    ],
+    "draft_reply": "Hello,\n\nThank you, we have received your documents for SR-40141. Our team will review them and update you.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m09",
+    "received": "2026-12-11T10:18:00+05:30",
+    "subject": "When will my service happen",
+    "body_redacted": "Ticket SR-40155. Please confirm the date.",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40155",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 0,
+    "decision": "READY",
+    "route_to": "support_team",
+    "reasons": [
+      "reply uses only export fields for SR-40155 (scheduled)"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. The technician visit for your Dishwasher (SR-40155) is scheduled for Tuesday 15 December, between 10 am and 1 pm.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m10",
+    "received": "2026-12-11T10:33:00+05:30",
+    "subject": "Status",
+    "body_redacted": "SR-40102 status please",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40102",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "awaiting_part",
+    "prior_contacts_same_ticket": 0,
+    "decision": "READY",
+    "route_to": "support_team",
+    "reasons": [
+      "reply uses only export fields for SR-40102 (awaiting_part)"
+    ],
+    "draft_reply": "Hello,\n\nYour Chimney service request (SR-40102) is waiting for a spare part. We will write to you with a visit date as soon as the part arrives.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m11",
+    "received": "2026-12-11T10:59:00+05:30",
+    "subject": "Burning smell from the microwave",
+    "body_redacted": "The microwave started smelling of burning plastic while heating milk and the display went off. I have unplugged it. Is it safe to use? Do I need a technician? Model KMW-25, bought in October.",
+    "category": "safety",
+    "language": "english",
+    "ticket_ref": null,
+    "order_ref": null,
+    "ticket_found": false,
+    "ticket_status": null,
+    "prior_contacts_same_ticket": 0,
+    "decision": "ESCALATE",
+    "route_to": "senior_agent_urgent",
+    "reasons": [
+      "possible safety hazard: a person must call; never auto-answer 'is it safe'"
+    ],
+    "draft_reply": "Hello,\n\nThank you for telling us. For your safety, please keep the appliance unplugged and do not use it until one of our technicians has inspected it. A senior member of our team will call you today to arrange the visit.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m12",
+    "received": "2026-12-11T11:14:00+05:30",
+    "subject": "Service request status",
+    "body_redacted": "Can you tell me when SR-40099 is scheduled? I need to take leave from work.",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40099",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 0,
+    "decision": "READY",
+    "route_to": "support_team",
+    "reasons": [
+      "reply uses only export fields for SR-40099 (scheduled)"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. The technician visit for your Refrigerator (SR-40099) is scheduled for Saturday 12 December, between 10 am and 1 pm.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m13",
+    "received": "2026-12-11T11:40:00+05:30",
+    "subject": "Cancel my service request",
+    "body_redacted": "Please cancel SR-40126, I got it fixed locally.",
+    "category": "cancel",
+    "language": "english",
+    "ticket_ref": "SR-40126",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 0,
+    "decision": "REVIEW",
+    "route_to": "dispatch",
+    "reasons": [
+      "action needed: cancel SR-40126 in the field-service system, then confirm"
+    ],
+    "draft_reply": "Hello,\n\nWe have received your request to cancel SR-40126. We will confirm once it is cancelled.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m14",
+    "received": "2026-12-11T12:05:00+05:30",
+    "subject": "Status update needed",
+    "body_redacted": "SR-4011 status please, booked on Monday.",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-4011",
+    "order_ref": null,
+    "ticket_found": false,
+    "ticket_status": null,
+    "prior_contacts_same_ticket": 0,
+    "decision": "REVIEW",
+    "route_to": "support_team",
+    "reasons": [
+      "SR-4011 is not a valid ticket number (should be SR + 5 digits); not guessing"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. We could not find service request SR-4011 in our system. Could you check the number on your booking SMS and reply with it, so we can look it up?\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m15",
+    "received": "2026-12-11T12:22:00+05:30",
+    "subject": "Re: Re: Where is my technician?",
+    "body_redacted": "Third mail. SR-40112. I took the day off for this. Very disappointed.",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40112",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 2,
+    "decision": "ESCALATE",
+    "route_to": "dispatch",
+    "reasons": [
+      "customer has written 3 times about SR-40112 today"
+    ],
+    "draft_reply": "Hello,\n\nWe are sorry for the wait on SR-40112. A member of our team is checking with the technician now and will update you shortly.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m16",
+    "received": "2026-12-11T12:48:00+05:30",
+    "subject": "Partnership",
+    "body_redacted": "Hi, we run an AI customer support platform used by 200+ brands. Would love 15 minutes to show you how we can cut your ticket volume by 60%.",
+    "category": "sales",
+    "language": "english",
+    "ticket_ref": null,
+    "order_ref": null,
+    "ticket_found": false,
+    "ticket_status": null,
+    "prior_contacts_same_ticket": 0,
+    "decision": "NO_REPLY",
+    "route_to": "ignore",
+    "reasons": [
+      "unsolicited sales pitch"
+    ],
+    "draft_reply": ""
+  },
+  {
+    "id": "m17",
+    "received": "2026-12-11T13:10:00+05:30",
+    "subject": "Technician visit",
+    "body_redacted": "My service SR-40144 - is it confirmed for tomorrow?",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40144",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 0,
+    "decision": "READY",
+    "route_to": "support_team",
+    "reasons": [
+      "reply uses only export fields for SR-40144 (scheduled)"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. The technician visit for your Split AC (SR-40144) is scheduled for Saturday 12 December, between 2 pm and 5 pm.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m18",
+    "received": "2026-12-11T13:36:00+05:30",
+    "subject": "Refund status KH-77960",
+    "body_redacted": "Returned the air fryer last week. When will I get my money back?",
+    "category": "refund",
+    "language": "english",
+    "ticket_ref": null,
+    "order_ref": "KH-77960",
+    "ticket_found": false,
+    "ticket_status": null,
+    "prior_contacts_same_ticket": 0,
+    "decision": "REVIEW",
+    "route_to": "returns_team",
+    "reasons": [
+      "refund status is not in the ticket export; returns team must look it up"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in about order KH-77960. We have passed your refund query to our returns team, who will reply with the status.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m19",
+    "received": "2026-12-11T14:02:00+05:30",
+    "subject": "Status",
+    "body_redacted": "Hi, SR-40118, any update?",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40118",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 0,
+    "decision": "READY",
+    "route_to": "support_team",
+    "reasons": [
+      "reply uses only export fields for SR-40118 (scheduled)"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. The technician visit for your Water purifier (SR-40118) is scheduled for Sunday 13 December, between 10 am and 1 pm.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m20",
+    "received": "2026-12-11T14:25:00+05:30",
+    "subject": "Wrong technician behaviour",
+    "body_redacted": "The technician who came yesterday for SR-40093 was rude to my mother and asked for ₹500 extra in cash 'for parts'. Is this your policy?",
+    "category": "misconduct",
+    "language": "english",
+    "ticket_ref": "SR-40093",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "closed",
+    "prior_contacts_same_ticket": 0,
+    "decision": "ESCALATE",
+    "route_to": "service_quality_manager",
+    "reasons": [
+      "complaint about technician behaviour / cash demand: possible fraud"
+    ],
+    "draft_reply": "Hello,\n\nWe are sorry for this experience. Kelvin technicians are not allowed to ask for extra cash. A senior member of our team will contact you today about SR-40093.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m21",
+    "received": "2026-12-11T15:01:00+05:30",
+    "subject": "Service date?",
+    "body_redacted": "Ticket SR-40160, when is the visit?",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40160",
+    "order_ref": null,
+    "ticket_found": false,
+    "ticket_status": null,
+    "prior_contacts_same_ticket": 0,
+    "decision": "REVIEW",
+    "route_to": "support_team",
+    "reasons": [
+      "SR-40160 is not in the export (may be newer than the 07:00 snapshot)"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. We could not find service request SR-40160 in our system. Could you check the number on your booking SMS and reply with it, so we can look it up?\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m22",
+    "received": "2026-12-11T15:30:00+05:30",
+    "subject": "Status please",
+    "body_redacted": "SR-40099 again. Is it tomorrow or not?",
+    "category": "status",
+    "language": "english",
+    "ticket_ref": "SR-40099",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 1,
+    "decision": "REVIEW",
+    "route_to": "dispatch",
+    "reasons": [
+      "second email about SR-40099 today: check nothing else is wrong"
+    ],
+    "draft_reply": "Hello,\n\nThank you for writing in. The technician visit for your Refrigerator (SR-40099) is scheduled for Saturday 12 December, between 10 am and 1 pm.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m23",
+    "received": "2026-12-11T16:12:00+05:30",
+    "subject": "Geyser installation",
+    "body_redacted": "I want to book installation for a new geyser I bought from Amazon. How do I do that?",
+    "category": "installation",
+    "language": "english",
+    "ticket_ref": null,
+    "order_ref": null,
+    "ticket_found": false,
+    "ticket_status": null,
+    "prior_contacts_same_ticket": 0,
+    "decision": "REVIEW",
+    "route_to": "support_team",
+    "reasons": [
+      "no installation policy in the data we were given; agent must answer"
+    ],
+    "draft_reply": "Hello,\n\nThank you for choosing Kelvin. Our team will reply with the steps to book installation for your new appliance.\n\nRegards,\nKelvin Home Appliances Customer Care"
+  },
+  {
+    "id": "m24",
+    "received": "2026-12-11T16:40:00+05:30",
+    "subject": "service request",
+    "body_redacted": "sr 40133 kab hoga please batao",
+    "category": "status",
+    "language": "hinglish",
+    "ticket_ref": "SR-40133",
+    "order_ref": null,
+    "ticket_found": true,
+    "ticket_status": "scheduled",
+    "prior_contacts_same_ticket": 0,
+    "decision": "READY",
+    "route_to": "support_team",
+    "reasons": [
+      "reply uses only export fields for SR-40133 (scheduled)"
+    ],
+    "draft_reply": "Namaste,\n\nAapke Microwave ki service (SR-40133) Monday 14 December ko 2 pm se 5 pm ke beech scheduled hai.\n\nDhanyavaad,\nKelvin Home Appliances Customer Care"
+  }
+]
